@@ -18,7 +18,6 @@ I'm a Computer Science & Engineering student at **Nirma University (Class of 202
 - Working with analytical databases, SQL, and data ingestion pipelines.
 - Previously worked on a SAC–ISRO-funded NavIC navigation and emergency assistance project.
 - Researching attention-based anomaly detection for network security.
-- Currently strengthening my foundations in C++ and data structures & algorithms.
 
 ## Tech stack
 
